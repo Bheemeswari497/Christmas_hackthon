@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>TextPsycho – Overthinking AI</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>TextPsycho</h1>
+      <p class="tagline">
+        An AI that deeply overthinks your one-word reply… and is 100% sure it’s right.
+      </p>
+    </header>
+
+    <main>
+      <section class="input-section">
+        <label for="userInput">Type a short reply (1–3 words):</label>
+        <div class="input-row">
+          <input
+            id="userInput"
+            type="text"
+            maxlength="40"
+            placeholder="ok, fine, sure, hmm..."
+          />
+          <button id="analyzeBtn">Overthink It</button>
+        </div>
+
+        <div class="tone-row">
+          <span>Tone:</span>
+          <label>
+            <input type="radio" name="tone" value="dramatic" checked />
+            Dramatic 🎭
+          </label>
+          <label>
+            <input type="radio" name="tone" value="corporate" />
+            Corporate 💼
+          </label>
+          <label>
+            <input type="radio" name="tone" value="therapist" />
+            Therapist 🛋️
+          </label>
+          <label>
+            <input type="radio" name="tone" value="toxic" />
+            Toxic Best Friend 😈
+          </label>
+        </div>
+      </section>
+
+      <section class="output-section">
+        <div id="loading" class="loading hidden">
+          <div class="spinner"></div>
+          <p>Overthinking way too hard…</p>
+        </div>
+
+        <div id="result" class="result hidden">
+          <h2>Overthought Analysis 🧠</h2>
+          <p id="analysisText"></p>
+          <div class="confidence">
+            <div class="bar-wrapper">
+              <div id="confidenceBar" class="bar"></div>
+            </div>
+            <p id="confidenceText"></p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>This AI has zero data and unlimited confidence. Do not use in real relationships.</p>
+      <p class="tiny">
+        Built with HTML, CSS, JS. Hosted on GitHub Pages. Trained on vibes, not facts.
+      </p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
